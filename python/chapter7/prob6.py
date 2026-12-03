@@ -1,0 +1,7 @@
+n=int(input("enter anumber:"))
+
+product=1
+for i in range(1, n+1):
+    product*=i
+
+print(f"factorial of {n} is {product}")    
