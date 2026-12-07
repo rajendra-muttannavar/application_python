@@ -9,3 +9,4 @@ print(total)
 
 t=(3, 1, 2)
 print(sorted(t))
+
