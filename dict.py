@@ -6,3 +6,8 @@ d={"name": "city"}
 print(d.get("city")) #none
 print(d.get("city", "unknown"))#unknown
 print(d["city"])#keyerror
+
+d={"name":"ravi"}
+d["age"]=20#add
+d["name"]="ravindra"#update
+print(d)
