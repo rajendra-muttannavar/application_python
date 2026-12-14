@@ -24,5 +24,3 @@ x=d.pop("c")
 del d["b"]
 print(x)
 print(d)
-
-
